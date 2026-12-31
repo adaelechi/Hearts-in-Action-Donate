@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Spline+Sans+Mono:ital,wght@0,300..700;1,300..700&family=Wix+Madefor+Display:wght@400..800&display=swap');
+
+
+@theme {
+  --color-bg: #fdfbf7;
+  --color-primary: #f1973f;
+  --color-prycont: #fcf2eb;
+  --color-secondary: #1c2b5b;
+  --color-seccont: #e6f2ff;
+  --color-tertiary: #2c6b02;
+  --color-tertcont: #f9ffe5;
+  --color-surface: #fff;
+  --color-outline: #d5d7e2;
+  --font-wixmadefor: 'Wix Madefor Display', 'Times New Roman', Times, serif;
+  --font-instrumentsans: 'Instrument Sans', 'Times New Roman', Times, serif;
+  --font-splinesans: 'Spline Sans Mono', 'Times New Roman', Times, serif;
+}
+
+
+.small-text {
+  color: var(--color-secondary);
+  font-family: 'Instrument Sans', 'Times New Roman', Times, serif;
+  font-weight: 400;
+}
+
+
