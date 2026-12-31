@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Spline+Sans+Mono:ital,wght@0,300..700;1,300..700&family=Wix+Madefor+Display:wght@400..800&display=swap');
 
 
 @theme {
@@ -23,5 +22,3 @@
   font-family: 'Instrument Sans', 'Times New Roman', Times, serif;
   font-weight: 400;
 }
-
-

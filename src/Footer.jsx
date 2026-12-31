@@ -51,10 +51,10 @@ function Footer() {
                         Follow HAI
                     </h4>
                     <div className=' flex gap-x-3 '>
-                        <a href="" className=' bg-white/10 content-center flex h-8 md:h-10  justify-center p-2 rounded-[50%] w-8 md:w-10'>
+                        <a href="https://www.instagram.com/ha.initiative?knvt=MXUzZTVpZHYwOHJwbw%3D%3D&utm_source=qr" className=' bg-white/10 content-center flex h-8 md:h-10  justify-center p-2 rounded-[50%] w-8 md:w-10' target='_blank'>
                             <Instagram className=' flex-wrap h-4 md:h-5 self-center text-white w-4 md:w-5' />
                         </a> 
-                        <a href="" className=' bg-white/10 content-center flex h-8 md:h-10 justify-center p-2 rounded-[50%] w-8 md:w-10'>
+                        <a href="https://x.com/heartsinaction?s=11" className=' bg-white/10 content-center flex h-8 md:h-10 justify-center p-2 rounded-[50%] w-8 md:w-10' target='_blank'>
                             <Twitter className=' flex-wrap h-4 md:h-5 inline self-center text-white w-4 md:w-5' />
                         </a>
                     </div>

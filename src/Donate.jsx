@@ -1,7 +1,22 @@
+import { useState } from 'react';
 import Copy from './assets/file-copy.svg?react';
 
 
 function Donate() {
+    const accNumber = "6546330730";
+    const [copied, setCopied] = useState(false);
+
+    const handleCopy = async () => {
+        try {
+            await navigator.clipboard.writeText(accNumber);
+            setCopied(true);
+            setTimeout(() => setCopied(false), 2000);
+        } catch (err) {
+            console.error("Failed to copy account number", err);
+        }
+    };
+
+
     return (
         <div className=" bg-prycont px-4 md:px-6 lg:px-12 py-8 md:py-12">
             <h2 className=" font-bold font-wixmadefor mb-3 text-3xl md:text-5xl text-secondary">
@@ -25,7 +40,7 @@ function Donate() {
                         Account Number
                     </span>
                     <span className="block font-instrumentsans font-semibold text-2xl md:text-3xl text-secondary">
-                        6546330730
+                        {accNumber}
                     </span>
                 </div>
                 <div className=" border-b border-t border-outline pb-6 py-4">
@@ -44,10 +59,10 @@ function Donate() {
                         HAI Donation
                     </span>
                 </div>
-                <button className=" bg-primary content-center cursor-pointer flex flex-wrap gap-x-1 h-12 justify-center justify-self-center px-2.5 rounded-3xl tracking-wide w-full md:w-[75%]">
-                    <Copy className=' h-4 flex-wrap self-center w-4' />
+                <button onClick={handleCopy} className=" bg-primary content-center cursor-pointer flex flex-wrap gap-x-1 h-12 justify-center justify-self-center px-2.5 rounded-3xl tracking-wide w-full md:w-[75%]">
+                    <Copy  className=' h-4 flex-wrap self-center w-4' />
                     <span className=" font-instrumentsans font-semibold text[1rem] md:text-xl">
-                        Copy account number
+                        { copied ? "Account number copied to clipboard." : "Copy account number" }
                     </span>
                 </button>
                 <div className=" mt-3 pb-6 py-4">
