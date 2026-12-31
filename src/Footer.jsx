@@ -36,7 +36,7 @@ function Footer() {
                     <div className=' mb-1'>
                         <Phone className=' flex-wrap h-4 inline mr-2 self-center text-primary w-4' />
                         <span className=' font-instrumentsans text-xs md:text-[16px] text-white'>
-                            +234 000 000 0000
+                            +234 916 939 5001
                         </span>
                     </div>
                     <div className=' mb-1'>
