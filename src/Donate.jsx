@@ -68,7 +68,7 @@ function Donate() {
             </div>
             <div className=" my-6">
                 <p className="  small-text lg:leading-7 my-4 text-[16px] md:text-xl">
-                    After donating, please send your receipt to <a href="mailto:info.hainitiative@gmail.com" className="font-semibold underline">info.hainitiative@gmail.com</a> or WhatsApp: <span className="font-semibold underline">0800000</span> so we can thank you and keep our records straight.
+                    After donating, please send your receipt to <a href="mailto:info.hainitiative@gmail.com" className="font-semibold underline">info.hainitiative@gmail.com</a> so we can thank you and keep our records straight.
                 </p>
                 <p className="  small-text lg:leading-7 text-[16px] md:text-xl">
                     Questions? Contact us <a href="mailto:info.hainitiative@gmail.com" className="font-semibold underline">here</a>
