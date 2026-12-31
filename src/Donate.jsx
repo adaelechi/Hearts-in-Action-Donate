@@ -26,7 +26,7 @@ function Donate() {
                 Hearts in Action Initiative is a nonprofit running charity outreaches, mainly for young girls. <br className=" hidden md:block" />
                 Every gift, big or small, helps us show up for them.
             </p>
-            <div className=" bg-surface border-outline border px-6 md:px-8 lg:px-10 pb-6 pt-4 rounded-3xl ">
+            <div className=" bg-surface border-outline border px-6 md:px-8 lg:px-10 pb-8 pt-4 rounded-3xl ">
                 <div className=" border-b border-b-outline pb-6 py-4">
                     <span className=" small-text block mb-2 text-xs md:text-xl">
                         Bank
@@ -65,11 +65,6 @@ function Donate() {
                         { copied ? "Account number copied to clipboard." : "Copy account number" }
                     </span>
                 </button>
-                <div className=" mt-3 pb-6 py-4">
-                    <span className=" block font-instrumentsans md:font-semibold text-center text-xs md:text-xl text-tertiary tracking-wider">
-                        Account number copied to clipboard.
-                    </span>
-                </div>
             </div>
             <div className=" my-6">
                 <p className="  small-text lg:leading-7 my-8 text-[16px] md:text-xl">

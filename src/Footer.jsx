@@ -1,4 +1,4 @@
-import Logo from './assets/hai-logo.svg?react';
+import Logo from './assets/hai-logo.svg';
 import Email from './assets/email.svg?react';
 import Phone from './assets/phone.svg?react';
 import Mappin from './assets/map-pin.svg?react';
@@ -11,7 +11,7 @@ function Footer() {
     return (
         <div className=" bg-secondary bottom-0 h-fit px-4 md:px-6 lg:px-12 pt-8 pb-6 md:py-12">
             <div className=' flex flex-wrap gap-x-3.5 mb-2'>
-                <Logo className=' h-8 rounded-[50%] w-8' />
+                <img src={Logo} alt='Hearts in Action Initiative logo' className=' h-8 rounded-[50%] w-8' />
                 <h3 className=' font-semibold font-wixmadefor text-2xl md:text-3xl text-white'>
                     Hearts in Action Initiative
                 </h3>
