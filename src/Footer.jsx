@@ -11,17 +11,17 @@ function Footer() {
     return (
         <div className=" bg-secondary bottom-0 h-fit px-4 md:px-6 lg:px-12 pt-8 pb-6 md:py-12">
             <div className=' flex flex-wrap gap-x-3.5 mb-2'>
-                <img src={Logo} alt='Hearts in Action Initiative logo' className=' h-8 rounded-[50%] w-8' />
-                <h3 className=' font-semibold font-wixmadefor text-2xl md:text-3xl text-white'>
-                    Hearts in Action Initiative
+                <img src={Logo} alt='Hearts in Action Initiative logo' className=' flex h-8 rounded-[50%] self-center w-8' />
+                <h3 className=' font-semibold font-wixmadefor text-xl xs:text-2xl md:text-3xl text-white'>
+                    Hearts in <br className=' block sm:hidden' />Action Initiative
                 </h3>
             </div>
             <p className=" font-instrumentsans leading-7 lg:leading-7 mb-3 text-[16px] md:text-[18px] text-white">
                 Bringing love and hope to girls, orphans, and vulnerable children. 
                 Supporting education, menstrual health, and mentorship in partnership with local communities.
             </p>
-            <div className=' gap-x-2.5 lg:gap-x-0 grid grid-cols-2'>
-                <div className=' col-start-1 col-end-2'>
+            <div className='block md:gap-x-2.5 lg:gap-x-0 md:grid md:grid-cols-2'>
+                <div className=' mb-3 md:mb-0 md:col-start-1 md:col-end-2'>
                     <h4 className='font-semibold font-wixmadefor mb-2 text-[1.1rem] text-white'>
                         Contact
                     </h4>
@@ -46,7 +46,7 @@ function Footer() {
                         </span>
                     </div>
                 </div>
-                <div className=' col-start-2 col-end-3'>
+                <div className=' mb-4 md:mb-0 md:col-start-2 md:col-end-3'>
                     <h4 className='font-semibold font-wixmadefor mb-2 text-[1.1rem] text-white'>
                         Follow HAI
                     </h4>
@@ -60,7 +60,7 @@ function Footer() {
                     </div>
                 </div>
             </div>
-            <div className='border-t border-outline/70 pb-2 py-4 my-2'>
+            <div className='border-t border-outline/70 pt-4'>
                 <Copyright className=' h-4 flex-wrap inline mr-1.5 self-center text-white w-4 ' />
                 <span className=' font-instrumentsans text-xs md:text-[16px] text-white'>
                     2026 Hearts in Action Initiative (HAI). All rights reserved.

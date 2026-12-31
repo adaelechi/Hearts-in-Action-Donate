@@ -18,11 +18,11 @@ function Donate() {
 
 
     return (
-        <div className=" bg-prycont px-4 md:px-6 lg:px-12 py-8 md:py-12">
-            <h2 className=" font-bold font-wixmadefor mb-3 text-3xl md:text-5xl text-secondary">
+        <div className=" bg-prycont px-4 md:px-6 lg:px-12 py-4 md:py-12">
+            <h2 className=" font-bold font-wixmadefor mb-2 text-3xl md:text-5xl text-secondary">
                 Support Hearts in <br className=" md:hidden" /> Action Initiative
             </h2>
-            <p className=" small-text lg:leading-7 mb-8 text-[16px] md:text-xl">
+            <p className=" small-text lg:leading-7 mb-5 text-[16px] md:text-xl">
                 Hearts in Action Initiative is a nonprofit running charity outreaches, mainly for young girls. <br className=" hidden md:block" />
                 Every gift, big or small, helps us show up for them.
             </p>
@@ -59,18 +59,18 @@ function Donate() {
                         HAI Donation
                     </span>
                 </div>
-                <button onClick={handleCopy} className=" bg-primary content-center cursor-pointer flex flex-wrap gap-x-1 h-12 justify-center justify-self-center px-2.5 rounded-3xl tracking-wide w-full md:w-[75%]">
-                    <Copy  className=' h-4 flex-wrap self-center w-4' />
+                <button onClick={handleCopy} className={copied ? " bg-tertiary content-center cursor-pointer flex flex-wrap gap-x-1 h-12 justify-center justify-self-center px-2.5 rounded-3xl tracking-wide w-full md:w-[75%] text-white" : " bg-primary content-center cursor-pointer flex flex-wrap gap-x-1 h-12 justify-center justify-self-center px-2.5 rounded-3xl tracking-wide w-full md:w-[75%]"}>
+                    <Copy className={copied ? 'hidden' : 'inline h-4 flex-wrap self-center w-4'} />
                     <span className=" font-instrumentsans font-semibold text[1rem] md:text-xl">
-                        { copied ? "Account number copied to clipboard." : "Copy account number" }
+                        { copied ? "Copied to clipboard" : "Copy account number" }
                     </span>
                 </button>
             </div>
             <div className=" my-6">
-                <p className="  small-text lg:leading-7 my-8 text-[16px] md:text-xl">
+                <p className="  small-text lg:leading-7 my-4 text-[16px] md:text-xl">
                     After donating, please send your receipt to <a href="mailto:info.hainitiative@gmail.com" className="font-semibold underline">info.hainitiative@gmail.com</a> or WhatsApp: <span className="font-semibold underline">0800000</span> so we can thank you and keep our records straight.
                 </p>
-                <p className="  small-text lg:leading-7 my-8 text-[16px] md:text-xl">
+                <p className="  small-text lg:leading-7 text-[16px] md:text-xl">
                     Questions? Contact us <a href="mailto:info.hainitiative@gmail.com" className="font-semibold underline">here</a>
                 </p>
             </div>

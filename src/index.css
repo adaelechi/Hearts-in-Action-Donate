@@ -2,6 +2,7 @@
 
 
 @theme {
+  --breakpoint-xs: 20rem;
   --color-bg: #fdfbf7;
   --color-primary: #f1973f;
   --color-prycont: #fcf2eb;
